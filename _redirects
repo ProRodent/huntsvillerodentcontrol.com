@@ -4,5 +4,22 @@
 /areas     /areas/     301
 /blog      /blog/      301
 
+# Merged area pages
+/areas/research-park  /areas/cummings-research-park  301
+/areas/medical-district  /areas/downtown  301
+/areas/blossomwood  /areas/huntsville-neighborhoods  301
+/areas/brookhaven  /areas/huntsville-neighborhoods  301
+/areas/jones-valley  /areas/huntsville-neighborhoods  301
+/areas/lake-forest  /areas/huntsville-neighborhoods  301
+/areas/midcity  /areas/huntsville-neighborhoods  301
+/areas/providence  /areas/huntsville-neighborhoods  301
+/areas/rolling-hills  /areas/huntsville-neighborhoods  301
+/areas/sherwood-park  /areas/huntsville-neighborhoods  301
+/areas/south-huntsville  /areas/huntsville-neighborhoods  301
+/areas/terry-heights  /areas/huntsville-neighborhoods  301
+/areas/whitesburg-estates  /areas/huntsville-neighborhoods  301
+/areas/mountain-gap  /areas/huntsville-neighborhoods  301
+/areas/laceys-spring  /areas/huntsville-neighborhoods  301
+
 # 404 catch-all
 /*  /404.html  404
